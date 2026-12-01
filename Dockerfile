@@ -13,7 +13,7 @@
 # some arguments that must be supplied
 ARG GOIMAGE
 ARG BASEIMAGE
-ARG VERSION="2.18.0"
+ARG VERSION="2.18.2"
 
 # Stage to build the driver
 FROM $GOIMAGE as builder
